@@ -11,6 +11,10 @@ Inspired by [eCarEdu](https://www.youtube.com/watch?v=-gBkNWhi_VA). The part num
 Don't worry. Just open the .ioc2 file in STM32CubeMX2 and hit the yellow button to generate the IDE project. Then open the project in STM32CubeIDE for Visual Studio Code and build it.
 
 # What's inside?
+* [MOTIX TLE9879QXA40 Arm Cortex-M3 microcontroller with LIN and BLDC MOSFET driver for automotive applications](https://www.infineon.com/assets/row/public/documents/10/49/infineon-tle9879qxa40-datasheet-en.pdf) (Infineon)
+* [P105LF4QLK power MOSFETs](https://semi.shindengen.co.jp/en/mos/P140LF4QLK) (Shindengen)
+* [TLE5012B GMR-based angle sensor (marking: 012B5020)](https://www.infineon.com/assets/row/public/documents/30/49/infineon-tle5012b-exxxx-datasheet-en.pdf) (Infineon)
+* [XENSIV TLE4961-1M Hall magnetic latch (marking: M11/24)](https://www.infineon.com/part/TLE4961-1M) (Infineon)
 
 ![Mazda CX-30 front wiper motor inside](/Assets/Images/mazda_cx30_wiper_actuator_inside.jpg)
 
