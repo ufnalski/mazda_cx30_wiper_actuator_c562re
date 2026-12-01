@@ -1,11 +1,15 @@
 # Mazda CX-30 (2023) MITSUBA WM23B front wiper module with brushless motor and LIN bus interface [STM32C562RE]
 
-Inspired by [eCarEdu](https://www.youtube.com/watch?v=-gBkNWhi_VA). The part number is [51550011 WM230-011](https://allegro.pl/listing?string=wm23) by [MITSUBA](https://www.mitsuba.co.jp/en/).
+Inspired by [eCarEdu](https://www.youtube.com/watch?v=-gBkNWhi_VA). The part number is [51550011 WM230-011](https://allegro.pl/listing?string=wm23) by [MITSUBA](https://www.mitsuba.co.jp/en/vpep/products/product_details/front_wiper_module_details.html).
 
 ![Mazda CX-30 front wiper motor module in action](/Assets/Images/mazda_cx30_wiper_actuator_in_action.jpg)
 
 > [!NOTE]
-> It is the world's first standard front wiper module that uses a 4-pole brushed wiper motor. Regarded as the world's top class compact wiper module due to the optimization of the electromagnetic circuit of the motor and the highly efficient deceleration mechanism. Source: [MITSUBA front wiper module flyer](https://www.mitsuba.co.jp/en/vpep/products/product_details/front_wiper_module_details.html)
+> It is a 3-phase 6-slot 4-pole BLDC motor[^1] drive.
+
+[^1]: [BLDC Winding Calculator](https://www.hlaboratories.com/tools/bldc-winding) (HLabs)
+
+![Mazda CX-30 front wiper motor rotor](/Assets/Images/mazda_cx30_wiper_four_pole_bldc.jpg)
 
 # Missing files?
 Don't worry. Just open the .ioc2 file in STM32CubeMX2 and hit the yellow button to generate the IDE project. Then open the project in STM32CubeIDE for Visual Studio Code and build it.
