@@ -9,6 +9,7 @@ Inspired by [eCarEdu](https://www.youtube.com/watch?v=-gBkNWhi_VA). The part num
 
 [^1]: [BLDC Winding Calculator](https://www.hlaboratories.com/tools/bldc-winding) (HLabs)
 
+![Mazda CX-30 front wiper motor stator](/Assets/Images/mazda_cx30_wiper_actuator_inside_1.jpg)
 ![Mazda CX-30 front wiper motor rotor](/Assets/Images/mazda_cx30_wiper_four_pole_bldc.jpg)
 
 # Missing files?
